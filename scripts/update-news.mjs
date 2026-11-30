@@ -50,6 +50,7 @@ const KEYWORDS = [
 // Maps bare hostnames to their real Korean media name (verified by visiting
 // each site directly, not guessed from the domain).
 const SOURCE_NAME_MAP = {
+    'globalepic.co.kr': '글로벌에픽',
     'mbn.mk.co.kr': 'MBN',
     'betanews.net': '베타뉴스',
     'newswell.co.kr': '뉴스웰',
