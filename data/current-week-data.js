@@ -8,7 +8,7 @@ window.CURRENT_WEEK = {
   "periodLabel": "2026.11.30 ~ 2026.12.06",
   "periodStart": "2026-11-30",
   "periodEnd": "2026-12-06",
-  "generatedAt": "2026-12-07T08:36:00+09:00",
+  "generatedAt": "2026-12-07T08:56:49+09:00",
   "articles": [
     {
       "title": "카드 밀어내는 간편결제…네이버는 '기기', 카카오는 '연결'",
@@ -114,6 +114,13 @@ window.CURRENT_WEEK = {
       "source": "핀포인트뉴스",
       "date": "2026-12-04",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511281"
+    },
+    {
+      "title": "오픈AI·앤트로픽, AI발 보안 위협에 차세대 암호체계 도입 서두른다",
+      "summary": "",
+      "source": "디지털타임스",
+      "date": "2026-12-04",
+      "url": "https://www.dt.co.kr/article/12099120"
     },
     {
       "title": "뀨몰, 중소기업 판로·소상공인 수익·근로자 복지 잇는 상생 플랫폼 구...",
