@@ -81,6 +81,13 @@ window.CURRENT_WEEK = {
       "url": "https://www.newsis.com/view/NISX20261206_0003897646"
     },
     {
+      "title": "오픈AI·앤트로픽, AI발 보안 위협에 차세대 암호체계 도입 서두른다",
+      "summary": "",
+      "source": "디지털타임스",
+      "date": "2026-12-06",
+      "url": "https://www.dt.co.kr/article/12099120"
+    },
+    {
       "title": "쪼개고 깎고… 보험 수수료 분급제 앞두고 GA ‘부글부글’",
       "summary": "시행 한 달 앞두고 수수료 지급 한도 강화 GA협회 “수수료, 예상보다 8~10% 감소” 당국 “규제 우회 막기 위해 필요한 조치” 내년 1월 보험 판매 수수료 분급제 시행을 앞두고 보험사가 법인보험대리점(GA·General Agency)...",
       "source": "조선비즈",
@@ -114,13 +121,6 @@ window.CURRENT_WEEK = {
       "source": "핀포인트뉴스",
       "date": "2026-12-04",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511281"
-    },
-    {
-      "title": "오픈AI·앤트로픽, AI발 보안 위협에 차세대 암호체계 도입 서두른다",
-      "summary": "",
-      "source": "디지털타임스",
-      "date": "2026-12-04",
-      "url": "https://www.dt.co.kr/article/12099120"
     },
     {
       "title": "뀨몰, 중소기업 판로·소상공인 수익·근로자 복지 잇는 상생 플랫폼 구...",
