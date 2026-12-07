@@ -156,6 +156,13 @@ window.CURRENT_WEEK = {
       "source": "세계일보",
       "date": "2026-12-01",
       "url": "https://www.segye.com/newsView/20261201517076?OutUrl=naver"
+    },
+    {
+      "title": "차봇, 슈퍼카 구독 B2B 확대…기업 복지·마케팅 시장 공략",
+      "summary": "기업 복지몰과의 연계도 추진한다. 복지몰 운영 방식에 따라 상담 신청형과 이용권 직접 결제형 가운데 선택할 수 있으며 복지포인트 결제 연동도 협의할 수 있다. 차량 매칭부터 탁송, 고객 응대까지 차봇이 담당한다....",
+      "source": "ER 이코노믹리뷰",
+      "date": "2026-12-01",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=759131"
     }
   ]
 };
