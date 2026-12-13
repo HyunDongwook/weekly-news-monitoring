@@ -164,6 +164,7 @@ const SOURCE_NAME_MAP = {
     'sedaily.com': '서울경제',
     'econovill.com': 'ER 이코노믹리뷰',
     'fins.co.kr': '보험매일',
+    'thefairnews.co.kr': '더페어뉴스',
     'sateconomy.co.kr': '토요경제',
     '4th.kr': '포쓰저널',
     'ksilbo.co.kr': '경상일보',
