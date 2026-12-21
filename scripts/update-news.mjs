@@ -49,6 +49,9 @@ const KEYWORDS = [
 // Maps bare hostnames to their real Korean media name (verified by visiting
 // each site directly, not guessed from the domain).
 const SOURCE_NAME_MAP = {
+    'biz.sbs.co.kr': 'SBS Biz',
+    'news.kbs.co.kr': 'KBS',
+    'it.donga.com': 'IT동아',
     'globalepic.co.kr': '글로벌에픽',
     'mbn.mk.co.kr': 'MBN',
     'betanews.net': '베타뉴스',
